@@ -20,7 +20,7 @@ Thursday, December 3 · 5:00–7:00 p.m. PST · San Diego · Free · Approval an
 See the code behind a teacher’s software factory with CI checks and a Figma/CSV agent that produces 30 banners. Demos and technical Q&A begin at 5:30 after dinner and check-in at Google Building 6420, 6420 Sequence Drive. Apply through AI Tinkerers, not the co-host’s Meetup, and bring valid ID matching your registration.
 https://san-diego.aitinkerers.org/p/san-diego-agents-harnesses-and-software-factories
 
-ORANGE COUNTY (12)
+ORANGE COUNTY (11)
 
 Fall IMPOWER Symposium
 Wednesday, December 2 · 4:30–7:30 p.m. PST · Irvine · Free guest registration
@@ -66,11 +66,6 @@ UCI: Tag Integrity for Arm MTE
 Friday, December 4 · 11:00 a.m.–noon PST · Irvine · Donald Bren Hall 6011
 Bruno Crispo presents TAGShield, a compiler-based defense for spatial memory errors on the stack. The talk examines what Arm’s Memory Tagging Extension protects and evaluates the additional instrumentation on hardware that supports it.
 https://ics.uci.edu/event/tag-integrity-for-arm-mte-protecting-the-stack-from-spatial-memory-errors/
-
-UCI: Engineering Extracellular Matrix Viscoelasticity
-Friday, December 4 · 11:00 a.m.–noon PST · Irvine · Interdisciplinary Science and Engineering Building 1310
-Ryan Stowers studies how cells respond when the surrounding tissue changes its mechanical properties. Three-dimensional hydrogel models let researchers distinguish the effects of tissue stiffness from the way stress relaxes over time.
-https://engineering.uci.edu/news/events/index.php#event-details/de6cacf1-ea4c-4a0c-9835-159310e6d4d5
 
 UCI: Privacy and Safety in Human–AI Interactions
 Friday, December 4 · 1:00–2:00 p.m. PST · Irvine · Donald Bren Hall 6011
