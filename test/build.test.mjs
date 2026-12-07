@@ -16,8 +16,8 @@ const issue = loadIssue(findLatestIssuePath(root));
 
 test('latest issue contains the complete curated edition', () => {
   assert.equal(issue.featured.length, 3);
-  assert.equal(issue.events.length, 34);
-  assert.deepEqual(issue.counts, { Drive: 0, OC: 11, LA: 15, SD: 8, Later: 0 });
+  assert.equal(issue.events.length, 39);
+  assert.deepEqual(issue.counts, { Drive: 0, OC: 12, LA: 12, SD: 15, Later: 0 });
   assert.equal(issue.webUrl, 'https://socaltech.live/');
   assert.equal(issue.archiveUrl, `https://socaltech.live/issues/${issue.slug}/`);
 });
@@ -27,7 +27,7 @@ test('HTML and text email editions include every event and required footer contr
   const text = renderEmailText(issue, { postalAddress: 'Test address' });
 
   for (const event of [...issue.featured, ...issue.events]) {
-    assert.match(html, new RegExp(event.url.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')));
+    assert.ok(html.includes(`href="${event.url.replaceAll('&', '&amp;')}"`), event.url);
     assert.match(text, new RegExp(event.url.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')));
   }
   assert.match(html, /\{\{\{RESEND_UNSUBSCRIBE_URL\}\}\}/);
