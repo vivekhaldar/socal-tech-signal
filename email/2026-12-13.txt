@@ -1,0 +1,165 @@
+SOCAL TECH SIGNAL — December 13, 2026
+Monday, December 14 through Sunday, December 20
+
+View this issue on the web: https://socaltech.live/
+
+THREE TO CIRCLE
+
+EDITOR'S PICK 01: Irvine AI: The AI Software Factory and the Rise of Physical AI
+Thursday, December 17 · 5:30–7:30 p.m. PST · Irvine · Free RSVP
+Kyle Spreeman takes 25 minutes on how AI changes the software development lifecycle; Microsoft’s Kevin Orbaker takes the next 25 on physical AI. Marcus Hobbs opens with ten trends. PlanetDDS’s Team Artemis hosts at the iQ Smart Center conference room, 17872 Gillette, Suite 120. Check-in starts at 5, the talks run from 5:30 to 6:30, and the last hour is for comparing notes with fellow engineers. Curious developers and builders experimenting with IoT are welcome.
+https://www.meetup.com/irvine-ai/events/317764152/
+
+EDITOR'S PICK 02: Glendale Claude Workshop: Measuring What Faster Coding Delivers
+Saturday, December 19 · 11:00 a.m.–2:00 p.m. PST · Glendale · Free · Approval required
+If a team generates more code, how can it tell whether customers are better off? Bring a laptop for Bgo’s working session with Claude Code and Claude Duet. Live demos and participants’ examples anchor a discussion of which results show up outside engineering. The organizer shares the venue after approval.
+https://luma.com/claude-v44z
+
+EDITOR'S PICK 03: DEVx AI Paper Club: Predicting Missing Links in Unseen Knowledge Graphs
+Thursday, December 17 · 7:00–9:00 p.m. PST · San Diego · Free RSVP
+A recommendation system may learn relationships in one graph and then face a new graph it has never seen. Paul Sukhanov walks through ULTRA, a model designed to predict missing links without first training on that new graph. The organizer links the paper and welcomes questions from newcomers. Meet in the seminar space off the lobby at 11988 El Camino Real.
+https://luma.com/devx-paper-club-dec-17-2026
+
+ORANGE COUNTY (5)
+
+EvoNexus: Super AI Builders Working Session
+Wednesday, December 16 · 6:00–8:00 p.m. PST · Irvine · Free registration; Claude Code access required by the proposed format
+Bring a coding or workflow problem you want to solve with other developers. The organizer’s proposed format starts with Claude Code use cases and problems from the room, then splits into groups to build solutions. Bring a laptop and an active Claude Code license, or be prepared to buy Pro for $20 during the session. This is for participants, not observers. EvoNexus is at 101 Academy Way, Suite 130.
+https://luma.com/p72sjqd6
+
+Bright Business Club: Work Through a Founder’s Operating Problem
+Thursday, December 17 · 9:00–11:00 a.m. PST · Costa Mesa · One free guest visit per club · Eligibility restricted
+After an accountability review, the group examines which introductions actually led to customers, capital or hires. A member or guest then brings an unresolved operating problem for the room to diagnose. Florin Diumea convenes the session at Serendipity Labs, 3200 Park Center Drive, 14th and 15th floors. It’s for founders and owners of businesses with $1M+ in revenue, or experienced fractional executives and B2B specialists. Only one business per specialty or industry is admitted.
+https://www.eventbrite.com/e/costa-mesa-bright-business-club-monthly-founders-and-experts-collaborative-tickets-1988525635706
+
+★ Irvine AI: The AI Software Factory and the Rise of Physical AI
+Thursday, December 17 · 5:30–7:30 p.m. PST · Irvine · Free RSVP
+Kyle Spreeman takes 25 minutes on how AI changes the software development lifecycle; Microsoft’s Kevin Orbaker takes the next 25 on physical AI. Marcus Hobbs opens with ten trends. PlanetDDS’s Team Artemis hosts at the iQ Smart Center conference room, 17872 Gillette, Suite 120. Check-in starts at 5, the talks run from 5:30 to 6:30, and the last hour is for comparing notes with fellow engineers. Curious developers and builders experimenting with IoT are welcome.
+https://www.meetup.com/irvine-ai/events/317764152/
+
+EvoNexus: Builder-Led AI Walkthroughs
+Thursday, December 17 · 5:30–7:00 p.m. PST · Irvine · Free public registration
+An alternative to the simultaneous Irvine AI talks: practitioners walk through AI technology they use in their own work and take questions during the presentations. The organizer hasn’t named this week’s speakers or tools. This is a separate event from Wednesday’s Claude Code working session. Meet at EvoNexus, 101 Academy Way, Suite 130.
+https://luma.com/cfo1b47b
+
+Boba and Code: iOS Coding Hour
+Sunday, December 20 · 1:00–2:00 p.m. PST · Garden Grove · Free RSVP
+Join Kenny D. for an hour of informal coding at the back of Summerfield Tea Bar, 12460 South Euclid Street. It’s open to first-time iOS developers, experienced Apple-platform programmers and people working on other software. There’s no announced lesson or featured speaker; go if you’d rather code alongside other developers than sit through a talk.
+https://www.meetup.com/boba-and-code-ios-development-software-and-startups/events/317650079/
+
+LOS ANGELES (9)
+
+Caltech Astronomy on Tap: Broadcasting from Orbit and Seeing Early Galaxies
+Monday, December 14 · 7:30–9:30 p.m. PST · Pasadena · Free, no reservation
+How do you get live 4K video from the International Space Station to viewers on Earth? Liam Kennedy opens with the broadcast system at 7:30. At 8:30, Aliza Beverage explains what the James Webb Space Telescope can tell us about early galaxies. Both talks include Q&A on the patio at Dog Haus Biergarten in Old Pasadena.
+https://www.caltech.edu/campus-life-events/calendar/astronomy-on-tap-73
+
+Startup Cafe: Explaining Frontier Technology to Investors
+Wednesday, December 16 · 8:45–10:30 a.m. PST · Venice · Free standard registration
+Cynthia Jean Kember, head of media and marketing at Type One Ventures, discusses how she explains frontier investments to founders and limited partners. Coffee starts at 8:45; the talk and audience Q&A run from 9:30 to 10:30 at The KINN, 150 Horizon Avenue.
+https://luma.com/StartupCafeDec16
+
+Wedbush Ventures and A2H2: Five AI Founders Get Investor Feedback
+Wednesday, December 16 · 5:30–7:30 p.m. PST · Manhattan Beach · Free · Approval required
+Five founders show what they’re building and get feedback from Wedbush managing partner Petra Griffith. Apply to listen, or request a presenting slot if you’re past the idea stage but haven’t started fundraising. Space was nearly full at verification; wait for approval and the address before traveling.
+https://luma.com/6irqm37h
+
+Pasadena Claude Users: Workflow Roundtable
+Wednesday, December 16 · 6:30–8:30 p.m. PST · Pasadena · Free waitlist only
+Bring a question about how you use Claude and compare approaches with other users. This independent roundtable rules out sales pitches; short demos are invited, but none is confirmed. FoundrSpace is upstairs on North Raymond Avenue with no elevator. A waitlist signup does not reserve a seat.
+https://luma.com/eyxoefky
+
+Launchpad Liftoff: Six Founder Presentations
+Thursday, December 17 · 6:00–8:00 p.m. PST · Santa Monica · Free · Approval required
+See what Launchpad Tech Ventures’ fall cohort shipped. Six founders present, followed by a chance to explore the products and ask the people who built them about their decisions. Hawke Media hosts at 2415 Michigan Avenue.
+https://luma.com/8m72k4rg
+
+The Social Lady Club: Build an AI Executive Assistant
+Thursday, December 17 · 6:00–9:00 p.m. PST · Venice · Free standard ticket
+Tal Navarro introduces agents and automation; Aisha Corpas Wynn and Lana Hout then guide participants through setting up an assistant for email, scheduling and filing and testing it on real tasks. The workshop is aimed at women. Bring a charged laptop and charger to The KINN, 150 Horizon Avenue.
+https://luma.com/ock4xj5a
+
+StrangeNew.World: AI Art and Coding Project Feedback
+Friday, December 18 · 3:00–5:00 p.m. PST · West Los Angeles · Free
+Bring an unfinished coding project or artwork and a question for other makers. This is informal peer feedback without a scheduled talk. Meet at 310 Coffee, 11625 Washington Boulevard; some participants stay after 5 to show their work.
+https://luma.com/lgnx49t3
+
+★ Glendale Claude Workshop: Measuring What Faster Coding Delivers
+Saturday, December 19 · 11:00 a.m.–2:00 p.m. PST · Glendale · Free · Approval required
+If a team generates more code, how can it tell whether customers are better off? Bring a laptop for Bgo’s working session with Claude Code and Claude Duet. Live demos and participants’ examples anchor a discussion of which results show up outside engineering. The organizer shares the venue after approval.
+https://luma.com/claude-v44z
+
+Claude Community LA: Video and Creative Workflows
+Sunday, December 20 · 9:00 a.m.–4:00 p.m. PST · Venice · Free · Approval required
+Explore how to use Claude for scriptwriting, video production and adapting one piece of content for multiple formats. The day combines workshops, demos and collaborative work at The KINN, 150 Horizon Avenue. The organizers haven’t posted a session-by-session schedule.
+https://luma.com/claude-g9qa
+
+SAN DIEGO (12)
+
+The LEAGUE: Soldering Clinic at the Robot Garage
+Monday, December 14 · 3:30–5:00 p.m. PST · Pacific Beach · Free Tech Club membership and enrollment required
+Students in grades 5–12 start by safely joining wires, move on to components and assemble a small electronics project with a supplied kit. Parents should enroll through the dated Pike13 link; a Meetup RSVP alone is not enrollment. The Robot Garage is at 1370 Wilbur Avenue.
+https://www.jointheleague.org/classes/soldering-clinic/
+
+Claude Community and UCSD: AI × Biology Project Updates
+Monday, December 14 · 5:30–8:30 p.m. PST · La Jolla · Free · Approval required
+Scientists, builders and founders share short updates on what they’re making with Claude and discuss what the local techbio group should work on next. This is a project exchange, not a lab course. UCSD lists Room 208, Design and Innovation Building, 9510 Innovation Lane; request approval before heading to campus.
+https://luma.com/claude-cima
+
+San Diego Robotics Club: Build an Autonomous RC Car
+Monday, December 14 · 6:00–8:00 p.m. PST · San Diego · Free RSVP
+Bring a DonkeyCar kit or a half-built RC car and get help from people who build open-source vehicles with neural networks. Still deciding what to buy? Come without a car and pick up a bill of materials. Meet at Coronado Brewing Company’s San Diego tasting room, 1205 Knoxville Street, not on Coronado Island.
+https://www.meetup.com/roboticsclub/events/315445823/
+
+VibeCraft: The Boardroom for AI
+Wednesday, December 16 · 7:45–8:45 a.m. PST · San Diego · First visit or student admission free; $10 breakfast ticket
+Compare the tools people have actually tried, pin down the problem in a business scenario and attempt a rough fix on your laptop. Each week stands alone. The free student tier is for high-school and university students; returning attendees can book breakfast at Ansir Innovation Center, 7670 Opportunity Road, Suite 255.
+https://eventship.com/event/the-boardroom-for-a-i-breakfast-meeting-1
+
+1 Million Cups: Seymore Labs and Higher Vibe Life
+Wednesday, December 16 · 9:00–11:00 a.m. PST · San Diego · Free RSVP
+Edgar Masters of Seymore Labs brings a vision-correction venture, and David Womack presents Higher Vibe Life. Each founder gets six minutes before the audience questions the business and offers feedback. The talks run until 10; the organizer lists a second hour for introductions and working through business problems. Park behind Ansir Innovation Center, 7670 Opportunity Road.
+https://www.meetup.com/1millioncupssd/events/317595985/
+
+Backland Labs and Perplexity: Hands-on Perplexity Computer Workshop
+Wednesday, December 16 · 6:00–7:30 p.m. PST · Downtown San Diego · Free · One ticket per person
+Watch a short demo, try the guided exercise on your own laptop and ask the Perplexity team where you got stuck. The workshop is for small-business owners, founders and operators, including first-time AI users. Register for the exact address; attendees get one month of Perplexity Pro and Computer credits.
+https://eventship.com/event/perplexity-computer-hands-on-workshop-in-san-diego-1
+
+San Diego Arduino Enthusiasts: Parts Swap in an Escape-Room Workshop
+Wednesday, December 16 · 7:00–9:00 p.m. PST · National City · Free RSVP
+Bring spare boards, components or test gear to trade with other builders, compare personal electronics projects and see the DIY electronics that run Steal & Escape’s rooms. This December meeting is a parts swap, not the microcontroller lesson advertised on some calendars. At 2602 Transportation Avenue, enter the workshop through the “Royale Wear” door.
+https://www.meetup.com/san-diego-hardware-startups-network/events/316561862/
+
+SoCal Business Innovation Hub: Practical AI Automation Lab
+Thursday, December 17 · 1:30–4:30 p.m. PST · San Diego · $50 Community Lab Seat · Ages 18+
+Bring one repetitive business task and a laptop. Identify the inputs and risks, prototype the workflow with sample data and test whether it’s worth keeping. No coding background required; leave confidential customer data out. Doors open at 1:15 at Firestation Innovation Coworking, 4704 College Avenue. Free standby is sold out; paid sales end at 1:30 Thursday.
+https://www.eventbrite.com/e/practical-ai-automation-lab-tickets-2004056967337
+
+★ DEVx AI Paper Club: Predicting Missing Links in Unseen Knowledge Graphs
+Thursday, December 17 · 7:00–9:00 p.m. PST · San Diego · Free RSVP
+A recommendation system may learn relationships in one graph and then face a new graph it has never seen. Paul Sukhanov walks through ULTRA, a model designed to predict missing links without first training on that new graph. The organizer links the paper and welcomes questions from newcomers. Meet in the seminar space off the lobby at 11988 El Camino Real.
+https://luma.com/devx-paper-club-dec-17-2026
+
+The 3D Print Club: Troubleshooting and Multipart Prototypes
+Friday, December 18 · 4:00–5:00 p.m. PST · San Diego · Ages 12–18 · Walk-ins welcome
+Learn to break a large design into printable pieces, troubleshoot a failed print and reuse filament waste. The Legler Benbough Teen IDEA Lab supplies 3D-printing filament at Valencia Park/Malcolm X Library, 5148 Market Street. Children under 12 may attend with an adult who helps throughout; no registration is required.
+https://sandiego.events.mylibrary.digital/event?id=368113
+
+Ramona Library: Python Basics for Teens
+Saturday, December 19 · 11:00 a.m.–noon PST · Ramona · Ages 10–17 · No signup listed
+For a young programmer ready to try a text-based language, Ramona Library offers an hour of introductory Python at 1275 Main Street. The library lists no prerequisites or equipment to bring; it doesn’t specify a particular project.
+https://sdcl.bibliocommons.com/v2/events/6aa31ba16059b704112a2100
+
+Decode High School Club: Add AI Features in Scratch
+Saturday, December 19 · 1:00–2:00 p.m. PST · 4S Ranch · Recommended for ages 7–12 · No signup listed
+Bring a laptop or Chromebook to try adding AI features in Scratch, the visual language that lets children build programs by connecting blocks. Decode High School Club hosts at 4S Ranch Library, 10433 Reserve Drive.
+https://sdcl.bibliocommons.com/v2/events/6a725f0bf4e5db3d00c67e50
+
+Full web issue: https://socaltech.live/
+
+SoCal Tech Signal
+Postal address required before launch
+Unsubscribe: {{{RESEND_UNSUBSCRIBE_URL}}}
+Privacy: https://socaltech.live/privacy.html
+Made with love by Vivek Haldar — https://vivekhaldar.com/
