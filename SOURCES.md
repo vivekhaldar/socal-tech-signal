@@ -145,6 +145,8 @@ Editorial direction for the September 14 revision: target 10–15 listings each 
 
 ## Maintenance
 
+December 13, 2026: Check individual ticket tiers. At The KINN, a public standard ticket can have different approval rules from a member ticket. In San Diego, a sold-out free standby tier and an available paid seat shared one Eventbrite listing. See [the dated sweep](docs/sweeps/2026-12-13.md).
+
 December 6, 2026: [Urban Workshop](https://urbanworkshop.net/eeclass/) publishes recurring class descriptions separately from dated booking inventory; match the class code and check the booking’s age limits and fee. For GDG conferences, use the chapter ticket page for actual admissions and pedestrian entrances, not a map pin or the venue’s usual front door. The [San Diego public library calendar](https://sandiego.events.mylibrary.digital/) surfaced a dated hardware club with walk-in and age rules. Recheck cancellation banners even for detailed programs: Vibe Code LA, HanaHaus office hours and an IEEE RF design talk were still discoverable after cancellation. See [the dated sweep](docs/sweeps/2026-12-06.md).
 
 November 22, 2026 OC checks: [UCI Builders Demo Day](https://luma.com/ro3oo9wg) explicitly welcomes the public but still requires approval; free/public is not instant admission. Hacker Fab's current demo-day page has no agenda, so do not transplant its August semiconductor program. Engineering's rendered ISEB 1010 venue overrides an inconsistent appended ICS geocoding token. EECS has a blank November 27 placeholder, not a verified holiday seminar. See [the OC research record](docs/sweeps/2026-11-22-oc-research.md).
