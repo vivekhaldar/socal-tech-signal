@@ -20,27 +20,7 @@ Thursday, December 17 · 7:00–9:00 p.m. PST · San Diego · Free RSVP
 A recommendation system may learn relationships in one graph and then face a new graph it has never seen. Paul Sukhanov walks through ULTRA, a model designed to predict missing links without first training on that new graph. The organizer links the paper and welcomes questions from newcomers. Meet in the seminar space off the lobby at 11988 El Camino Real.
 https://luma.com/devx-paper-club-dec-17-2026
 
-ORANGE COUNTY (10)
-
-Urban Workshop: Manual Milling Basics
-Tuesday, December 15 · 1:00–4:00 p.m. PST · Costa Mesa · $170 members / $213 nonmembers
-Learn to set up a Bridgeport-style vertical mill, choose a cutter and hold a workpiece steady while shaping metal or plastic. Bruce Ayer teaches MAC101 at Urban Workshop, 365 Clinton Street, Suite A. Ages 18+; no prerequisites. Wear pants, closed-toe shoes and a shirt that covers your shoulders.
-https://urbanworkshop.net/MAC100/
-
-Urban Workshop: Machine a Brass Hammer Head
-Tuesday, December 15 · 5:00–8:00 p.m. PST · Costa Mesa · $170 members / $213 nonmembers
-Turn round stock on a full-size metal lathe, bore a hole for a rubber tip and take home the brass hammer head you made. Bruce Ayer’s MAC201 at Urban Workshop, 365 Clinton Street, Suite A, is a separate beginner class; you don’t need the afternoon milling session. Ages 18+. Wear pants, closed-toe shoes and a short-sleeved shirt that covers your shoulders.
-https://urbanworkshop.net/MAC200/
-
-Urban Workshop: Build and Measure a Circuit
-Wednesday, December 16 · 1:00–4:00 p.m. PST · Costa Mesa · $146 members / $182 nonmembers
-Build a circuit on a breadboard, measure it with a digital multimeter and learn to set the current limit on a DC supply. Bruce Ayer also covers through-hole soldering in EEE101 at Urban Workshop, 365 Clinton Street, Suite A. No prerequisites. Adults can attend independently; ages 14–17 need a parent or guardian with them. Wear pants, closed-toe shoes and a shirt that covers your shoulders.
-https://urbanworkshop.net/eeclass/
-
-Urban Workshop: Soldering and Circuit Board Rework
-Wednesday, December 16 · 5:00–8:00 p.m. PST · Costa Mesa · $160 members / $200 nonmembers
-Assemble, inspect and rework both through-hole and surface-mount boards with Bruce Ayer in EEE102. The class covers how to tell whether a solder joint is acceptable and does not require the afternoon electronics lab. At Urban Workshop, 365 Clinton Street, Suite A. Adults or ages 14–17 with a parent or guardian; wear pants, closed-toe shoes and a shirt that covers your shoulders.
-https://urbanworkshop.net/EEE100/
+ORANGE COUNTY (5)
 
 EvoNexus: Super AI Builders Working Session
 Wednesday, December 16 · 6:00–8:00 p.m. PST · Irvine · Free registration; Claude Code access required by the proposed format
@@ -51,11 +31,6 @@ Bright Business Club: Work Through a Founder’s Operating Problem
 Thursday, December 17 · 9:00–11:00 a.m. PST · Costa Mesa · One free guest visit per club · Eligibility restricted
 After an accountability review, the group examines which introductions actually led to customers, capital or hires. A member or guest then brings an unresolved operating problem for the room to diagnose. Florin Diumea convenes the session at Serendipity Labs, 3200 Park Center Drive, 14th and 15th floors. It’s for founders and owners of businesses with $1M+ in revenue, or experienced fractional executives and B2B specialists. Only one business per specialty or industry is admitted.
 https://www.eventbrite.com/e/costa-mesa-bright-business-club-monthly-founders-and-experts-collaborative-tickets-1988525635706
-
-Urban Workshop: Laser Cutting and Etching
-Thursday, December 17 · 5:00–8:00 p.m. PST · Costa Mesa · $146 members / $182 nonmembers
-Prepare vector and raster designs in CorelDraw, then use an Epilog CO₂ laser to cut or engrave material. Bruce Ayer’s LAS101 includes an anodized aluminum water bottle to etch. No prerequisites. At Urban Workshop, 365 Clinton Street, Suite A; adults or ages 14–17 with a parent or guardian. Wear pants, closed-toe shoes and a shirt that covers your shoulders.
-https://urbanworkshop.net/LAS100/
 
 ★ Irvine AI: The AI Software Factory and the Rise of Physical AI
 Thursday, December 17 · 5:30–7:30 p.m. PST · Irvine · Free RSVP
