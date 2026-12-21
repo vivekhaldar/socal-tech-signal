@@ -9,6 +9,9 @@ const templatePath = path.join(here, 'template.html');
 const outputPath = path.join(here, 'index.html');
 const template = fs.readFileSync(templatePath, 'utf8');
 const issue = loadIssue(sourcePath);
+const holiday = issue.slug === '2026-12-20'
+  ? fs.readFileSync(path.join(here, 'content/2026-12-20-lights.html'), 'utf8')
+  : '';
 
 const signupMode = process.env.SIGNUP_MODE || 'live';
 const signupEndpoint = process.env.SIGNUP_ENDPOINT
@@ -16,6 +19,7 @@ const signupEndpoint = process.env.SIGNUP_ENDPOINT
 const data = { ...issue, signup: { mode: signupMode, endpoint: signupEndpoint } };
 const render = (canonicalUrl) => template
   .replace('__CANONICAL_URL__', canonicalUrl)
+  .replace('<!-- edition overlay -->', holiday)
   .replace('__ISSUE_DATA__', serializeForScript(data));
 
 fs.writeFileSync(outputPath, render('https://socaltech.live/'));
