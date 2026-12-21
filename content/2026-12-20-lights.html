@@ -1,0 +1,68 @@
+<template id="christmas">
+  <div class="christmas" aria-hidden="true">
+    <style>
+      .christmas { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+      .christmas + .hero-grid { position: relative; }
+      .christmas .glint { transform-box: fill-box; transform-origin: center; }
+      .christmas .flake { position: absolute; inset-block: 0; color: white; }
+      @media screen and (prefers-reduced-motion: no-preference) {
+        .christmas .glint { animation: sparkle 4s ease-in-out infinite; }
+        .christmas .flake { animation: snowfall linear infinite; }
+      }
+      @media print, (prefers-reduced-motion: reduce) {
+        .christmas .flake, .christmas .glint { display: none; }
+      }
+      @keyframes sparkle {
+        0%, 35%, 100% { transform: scale(0); }
+        16% { transform: scale(1) rotate(45deg); }
+      }
+      @keyframes snowfall {
+        from { transform: translate(-12px, -5%); }
+        50% { transform: translate(16px, 50%); }
+        to { transform: translate(-8px, 100%); }
+      }
+    </style>
+    <svg width="100%" height="60" fill="var(--ink)">
+      <defs>
+        <g id="bulb">
+          <rect x="-4" y="-2" width="8" height="8" rx="2"/>
+          <path d="M0 4C-12 4 -6 22 0 22S12 4 0 4Z" fill="currentColor" stroke="var(--ink)" stroke-width="1.8"/>
+          <path d="M-3 9v3" stroke="white" stroke-width="2" stroke-linecap="round"/>
+        </g>
+        <path id="spark" fill="white" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10"/>
+        <pattern id="lights" patternUnits="userSpaceOnUse" width="320" height="60">
+          <path d="M0 0Q160 62 320 0" fill="none" stroke="var(--ink)" stroke-width="2"/>
+          <use href="#bulb" transform="translate(32 11) rotate(-15)" color="var(--vermilion)"/>
+          <use href="#bulb" transform="translate(96 26) rotate(9)" color="var(--cobalt)"/>
+          <use href="#bulb" transform="translate(160 31)" color="#ffb21c"/>
+          <use href="#bulb" transform="translate(224 26) rotate(-9)" color="var(--sd)"/>
+          <use href="#bulb" transform="translate(288 11) rotate(15)" color="#ff5392"/>
+          <use class="glint" href="#spark" x="45" y="22"/>
+          <use class="glint" href="#spark" x="105" y="40" style="animation-delay:-3.2s"/>
+          <use class="glint" href="#spark" x="171" y="44" style="animation-delay:-2.4s"/>
+          <use class="glint" href="#spark" x="238" y="37" style="animation-delay:-1.6s"/>
+          <use class="glint" href="#spark" x="295" y="24" style="animation-delay:-.8s"/>
+        </pattern>
+      </defs>
+      <rect width="100%" height="60" fill="url(#lights)"/>
+    </svg>
+  </div>
+</template>
+<script>
+  const remaining = Date.parse('2026-12-28T00:00:00-08:00') - Date.now();
+  if (remaining > 0 && remaining <= 8 * 86400000) {
+    const lights = document.getElementById('christmas').content.firstElementChild;
+    for (let i = 0; i < 36; i++) {
+      const flake = document.createElement('span');
+      flake.className = 'flake';
+      flake.textContent = i % 4 ? '•' : '❄︎';
+      flake.style.left = `${i * 100 / 36}%`;
+      flake.style.fontSize = `${10 + (i * 7) % 13}px`;
+      flake.style.animationDuration = `${9 + i % 8}s`;
+      flake.style.animationDelay = `-${i * 3.71}s`;
+      lights.append(flake);
+    }
+    document.querySelector('.hero-grid').before(lights);
+    setTimeout(() => lights.remove(), remaining);
+  }
+</script>
