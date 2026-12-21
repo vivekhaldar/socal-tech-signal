@@ -1,0 +1,794 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#dfff35">
+  <meta name="description" content="A weekly field guide to the best in-person AI, engineering, security, and founder events across Southern California.">
+  <link rel="canonical" href="https://socaltech.live/issues/2026-12-20/">
+  <title>SoCal Tech Signal — Weekly field guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&family=Unbounded:wght@400;550;700;850&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --paper: oklch(97% 0.008 104);
+      --paper-deep: oklch(92% 0.02 106);
+      --ink: oklch(20% 0.035 275);
+      --ink-soft: oklch(40% 0.035 273);
+      --line: oklch(76% 0.025 105);
+      --signal: oklch(88% 0.21 116);
+      --signal-deep: oklch(74% 0.2 117);
+      --cobalt: oklch(51% 0.25 274);
+      --vermilion: oklch(64% 0.23 32);
+      --oc: oklch(64% 0.23 32);
+      --la: oklch(51% 0.25 274);
+      --sd: oklch(61% 0.16 158);
+      --drive: oklch(53% 0.15 326);
+      --later: oklch(53% 0.15 326);
+      --featured: var(--signal);
+      --font-display: "Unbounded", "Arial Black", sans-serif;
+      --font-ui: "Instrument Sans", "Arial Narrow", sans-serif;
+      --step--1: 0.8125rem;
+      --step-0: 1rem;
+      --step-1: clamp(1.15rem, 1.05rem + 0.45vw, 1.42rem);
+      --step-2: clamp(1.5rem, 1.2rem + 1vw, 2.15rem);
+      --step-3: clamp(2.25rem, 1.65rem + 2.8vw, 4.4rem);
+      --step-4: clamp(3.5rem, 2.25rem + 6vw, 7.8rem);
+      --space-1: 0.25rem;
+      --space-2: 0.5rem;
+      --space-3: 0.75rem;
+      --space-4: 1rem;
+      --space-6: 1.5rem;
+      --space-8: 2rem;
+      --space-12: 3rem;
+      --space-16: 4rem;
+      --space-24: 6rem;
+      --max: 78rem;
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-width: 20rem;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: var(--font-ui);
+      font-size: var(--step-0);
+      line-height: 1.5;
+      font-kerning: normal;
+      padding-left: env(safe-area-inset-left);
+      padding-right: env(safe-area-inset-right);
+    }
+
+    a { color: inherit; }
+    button, select { font: inherit; }
+    button { color: inherit; }
+    .skip-link {
+      position: fixed;
+      left: 1rem;
+      top: -5rem;
+      z-index: 100;
+      padding: 0.75rem 1rem;
+      background: var(--ink);
+      color: var(--paper);
+    }
+    .skip-link:focus { top: 1rem; }
+    .visually-hidden {
+      position: absolute !important;
+      width: 1px !important;
+      height: 1px !important;
+      padding: 0 !important;
+      margin: -1px !important;
+      overflow: hidden !important;
+      clip: rect(0, 0, 0, 0) !important;
+      white-space: nowrap !important;
+      border: 0 !important;
+    }
+    :focus-visible { outline: 3px solid var(--signal); outline-offset: 3px; }
+
+    .shell {
+      width: min(calc(100% - 2rem), var(--max));
+      margin-inline: auto;
+    }
+
+    .masthead {
+      min-height: 4.5rem;
+      border-bottom: 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-4);
+      padding-block: var(--space-3);
+    }
+    .brand {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 0.55rem;
+      text-decoration: none;
+      letter-spacing: -0.04em;
+      font-weight: 700;
+      font-size: 1.08rem;
+    }
+    .brand-slash { color: var(--vermilion); font-weight: 400; }
+    .masthead-note {
+      margin: 0;
+      color: var(--ink);
+      font-size: var(--step--1);
+      text-align: right;
+      line-height: 1.25;
+      max-width: 17rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .hero {
+      position: relative;
+      overflow: clip;
+      padding-block: clamp(4rem, 9vw, 8rem) clamp(4rem, 8vw, 7rem);
+      border-block: 1px solid var(--ink);
+      background: var(--signal);
+    }
+    .hero-grid {
+      display: grid;
+      gap: var(--space-12);
+      align-items: end;
+    }
+    .issue-kicker, .eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      margin: 0 0 var(--space-6);
+      font-size: var(--step--1);
+      font-weight: 750;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+    .issue-kicker::before {
+      content: "";
+      width: 2.5rem;
+      height: 0.45rem;
+      background: var(--vermilion);
+    }
+    h1 {
+      max-width: 13ch;
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: var(--step-4);
+      font-weight: 850;
+      line-height: 0.94;
+      letter-spacing: -0.055em;
+      text-wrap: balance;
+    }
+    .hero-copy {
+      display: grid;
+      gap: var(--space-6);
+      max-width: 38rem;
+    }
+    .dek {
+      margin: 0;
+      font-family: var(--font-ui);
+      font-size: var(--step-2);
+      font-weight: 560;
+      line-height: 1.08;
+      letter-spacing: -0.035em;
+    }
+    .audience { margin: 0; max-width: 55ch; color: var(--ink-soft); }
+    .issue-meta {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: var(--space-2) var(--space-4);
+      padding-top: var(--space-6);
+      border-top: 1px solid var(--line);
+      font-size: var(--step--1);
+    }
+    .issue-meta dt { font-weight: 750; text-transform: uppercase; letter-spacing: 0.08em; }
+    .issue-meta dd { margin: 0; }
+
+    .route-map {
+      position: absolute;
+      right: -4rem;
+      top: 1.25rem;
+      width: min(50vw, 40rem);
+      color: var(--ink);
+      opacity: 0.14;
+      pointer-events: none;
+    }
+
+    .subscribe {
+      background: var(--ink);
+      color: var(--paper);
+      border-bottom: 1px solid var(--ink);
+      padding-block: clamp(2.5rem, 6vw, 4.5rem);
+    }
+    .subscribe-grid {
+      display: grid;
+      gap: var(--space-8);
+      align-items: end;
+    }
+    .subscribe-copy { max-width: 47rem; }
+    .subscribe-kicker {
+      margin: 0 0 var(--space-4);
+      color: var(--signal);
+      font-size: var(--step--1);
+      font-weight: 750;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+    .subscribe h2 {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: clamp(1.65rem, 1.25rem + 1.8vw, 3rem);
+      font-weight: 700;
+      line-height: 1.03;
+      letter-spacing: -0.05em;
+    }
+    .subscribe-note {
+      max-width: 50ch;
+      margin: var(--space-4) 0 0;
+      color: color-mix(in oklch, var(--paper) 78%, var(--ink));
+    }
+    .subscribe-form { min-width: 0; }
+    .subscribe-fields {
+      display: grid;
+      gap: var(--space-2);
+    }
+    .subscribe-input,
+    .subscribe-button {
+      min-width: 0;
+      min-height: 3.35rem;
+      border: 2px solid var(--paper);
+      border-radius: 0;
+      font: inherit;
+      font-weight: 700;
+    }
+    .subscribe-input {
+      width: 100%;
+      background: var(--paper);
+      color: var(--ink);
+      padding: 0.8rem 1rem;
+      font-size: 1rem;
+    }
+    .subscribe-input::placeholder { color: var(--ink-soft); opacity: 1; }
+    .subscribe-input[aria-invalid="true"] { border-color: var(--vermilion); outline-color: var(--vermilion); }
+    .subscribe-button {
+      background: var(--signal);
+      color: var(--ink);
+      border-color: var(--signal);
+      padding: 0.8rem 1.15rem;
+      cursor: pointer;
+      transition: transform 100ms var(--ease-out), background 120ms linear;
+    }
+    .subscribe-button:active { transform: scale(0.98); }
+    .subscribe-button:disabled { cursor: wait; opacity: 0.72; }
+    .subscribe-meta,
+    .subscribe-status {
+      margin: var(--space-3) 0 0;
+      font-size: var(--step--1);
+    }
+    .subscribe-meta { color: color-mix(in oklch, var(--paper) 70%, var(--ink)); }
+    .subscribe-meta a { text-underline-offset: 0.2em; }
+    .subscribe-status { min-height: 1.25rem; color: var(--signal); font-weight: 700; }
+    .subscribe-status[data-state="error"] { color: oklch(79% 0.16 34); }
+    .subscribe-status[data-state="success"] { color: var(--signal); }
+    .subscribe-honeypot {
+      position: absolute;
+      left: -10000px;
+      width: 1px;
+      height: 1px;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .section { padding-block: clamp(3.5rem, 7vw, 6rem); }
+    .section-head {
+      display: grid;
+      gap: var(--space-4);
+      margin-bottom: var(--space-12);
+      align-items: end;
+    }
+    .section-title {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: var(--step-3);
+      font-weight: 700;
+      line-height: 1;
+      letter-spacing: -0.055em;
+    }
+    .section-note { margin: 0; max-width: 42ch; color: var(--ink-soft); }
+
+    .features {
+      display: grid;
+      gap: var(--space-8);
+    }
+    .feature {
+      position: relative;
+      min-height: 20rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: var(--space-12);
+      padding: clamp(1.5rem, 4vw, 3rem);
+      color: var(--paper);
+      background: var(--ink);
+      overflow: hidden;
+      text-decoration: none;
+      transition: transform 220ms var(--ease-out), color 120ms linear;
+      animation: reveal 650ms var(--ease-out) both;
+      animation-delay: calc(var(--i, 0) * 70ms);
+    }
+    .feature::after {
+      content: attr(data-number);
+      position: absolute;
+      right: -0.05em;
+      bottom: -0.27em;
+      color: oklch(32% 0.04 247);
+      font-family: var(--font-display);
+      font-size: clamp(9rem, 22vw, 18rem);
+      line-height: 1;
+      z-index: 0;
+    }
+    .feature > * { position: relative; z-index: 1; }
+    .feature:nth-child(2) { background: var(--cobalt); }
+    .feature:nth-child(3) { background: var(--vermilion); color: var(--ink); }
+    .feature:nth-child(3)::after { color: color-mix(in oklch, var(--vermilion) 85%, var(--paper)); }
+    .feature h3 {
+      margin: 0;
+      max-width: 14ch;
+      font-family: var(--font-display);
+      font-size: var(--step-2);
+      font-weight: 700;
+      line-height: 1;
+      letter-spacing: -0.035em;
+    }
+    .feature-meta { margin: var(--space-4) 0 0; max-width: 40ch; font-size: var(--step--1); }
+    .feature-foot { display: flex; justify-content: space-between; align-items: end; gap: var(--space-4); }
+    .feature-description { margin: 0; max-width: 45ch; font-size: 0.92rem; }
+    .feature-arrow { font-size: 1.6rem; line-height: 1; }
+
+    .filter-dock {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: color-mix(in oklch, var(--paper) 94%, transparent);
+      border-block: 1px solid var(--ink);
+      padding-top: var(--space-2);
+      padding-bottom: var(--space-2);
+    }
+    .filter-scroll {
+      display: flex;
+      align-items: center;
+      gap: var(--space-2);
+      overflow-x: auto;
+      scrollbar-width: none;
+      padding-inline: max(1rem, env(safe-area-inset-left)) max(1rem, env(safe-area-inset-right));
+    }
+    .filter-scroll::-webkit-scrollbar { display: none; }
+    .filter-label { flex: 0 0 auto; margin-right: var(--space-2); font-size: var(--step--1); font-weight: 750; text-transform: uppercase; letter-spacing: 0.08em; }
+    .filter {
+      flex: 0 0 auto;
+      min-height: 2.75rem;
+      border: 1px solid var(--ink);
+      border-radius: 999px;
+      background: transparent;
+      padding: 0.55rem 0.95rem;
+      cursor: pointer;
+      font-size: var(--step--1);
+      font-weight: 700;
+      transition: transform 100ms var(--ease-out), background 120ms linear, color 120ms linear;
+    }
+    .filter[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+    .filter:active { transform: scale(0.97); }
+
+    .directory { padding-block: clamp(3.5rem, 7vw, 7rem); }
+    .directory-head {
+      display: grid;
+      gap: var(--space-4);
+      margin-bottom: var(--space-12);
+    }
+    .directory-count { margin: 0; color: var(--ink-soft); }
+    .region-group { margin-bottom: var(--space-24); }
+    .region-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: var(--space-4);
+      padding-bottom: var(--space-3);
+      border-bottom: 3px solid var(--region-color);
+      margin-bottom: var(--space-2);
+    }
+    .region-head h3 {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: var(--step-2);
+      font-weight: 700;
+      letter-spacing: -0.035em;
+    }
+    .region-count { font-size: var(--step--1); font-weight: 750; }
+    .region-group[data-region="Drive"] { --region-color: var(--drive); }
+    .region-group[data-region="OC"] { --region-color: var(--oc); }
+    .region-group[data-region="LA"] { --region-color: var(--la); }
+    .region-group[data-region="SD"] { --region-color: var(--sd); }
+    .region-group[data-region="Later"] { --region-color: var(--later); }
+
+    .event-list { list-style: none; margin: 0; padding: 0; }
+    .event {
+      container-type: inline-size;
+      border-bottom: 1px solid var(--line);
+    }
+    .event-link {
+      display: grid;
+      gap: var(--space-4);
+      padding-block: var(--space-6);
+      text-decoration: none;
+      transition: color 120ms linear;
+    }
+    .event-meta {
+      margin: 0 0 var(--space-3);
+      color: var(--ink-soft);
+      font-size: var(--step--1);
+      font-weight: 650;
+      font-variant-numeric: tabular-nums;
+    }
+    .event h4 {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: var(--step-1);
+      font-weight: 550;
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+      text-wrap: balance;
+    }
+    .event-description { margin: var(--space-3) 0 0; max-width: 70ch; color: var(--ink-soft); font-size: 0.94rem; }
+    .event-side { display: flex; align-items: end; justify-content: space-between; gap: var(--space-4); }
+    .tags { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+    .tag {
+      border: 1px solid var(--line);
+      padding: 0.23rem 0.5rem;
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    .event-arrow { color: var(--region-color); font-size: 1.3rem; line-height: 1; }
+    .empty { display: none; padding-block: var(--space-16); text-align: center; color: var(--ink-soft); }
+
+    .about {
+      padding-block: var(--space-16) var(--space-24);
+      background: var(--signal);
+      border-top: 1px solid var(--ink);
+    }
+    .about-grid { display: grid; gap: var(--space-8); }
+    .about h2 { margin: 0; font-family: var(--font-display); font-size: var(--step-2); font-weight: 700; letter-spacing: -0.04em; }
+    .about p { margin: 0; max-width: 68ch; }
+    .footer-line {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: var(--space-4);
+      margin-top: var(--space-12);
+      padding-top: var(--space-4);
+      border-top: 1px solid var(--ink);
+      font-size: var(--step--1);
+      font-weight: 700;
+    }
+    .maker-link {
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.22em;
+    }
+    .maker-link:hover { text-decoration-color: var(--vermilion); }
+    .maker-heart { color: var(--vermilion); }
+
+    @container (min-width: 42rem) {
+      .event-link { grid-template-columns: minmax(0, 1fr) 14rem; align-items: end; gap: var(--space-8); }
+    }
+
+    @media (min-width: 48rem) {
+      .shell { width: min(calc(100% - 4rem), var(--max)); }
+      .hero-grid { grid-template-columns: minmax(0, 1.15fr) minmax(18rem, 0.65fr); }
+      .subscribe-grid { grid-template-columns: minmax(0, 0.9fr) minmax(24rem, 0.7fr); gap: var(--space-12); }
+      .subscribe-fields { grid-template-columns: minmax(0, 1fr) auto; }
+      .section-head { grid-template-columns: 1fr 22rem; }
+      .features { grid-template-columns: 1.2fr 0.8fr; grid-template-rows: 1fr 1fr; }
+      .feature:first-child { grid-row: 1 / 3; min-height: 42rem; }
+      .feature:not(:first-child) { min-height: 20rem; }
+      .directory-head { grid-template-columns: 1fr auto; align-items: end; }
+      .about-grid { grid-template-columns: minmax(12rem, 0.45fr) minmax(0, 1fr); }
+    }
+
+    @media (min-width: 72rem) {
+      .masthead { min-height: 5.25rem; }
+      .event-link { padding-block: var(--space-8); }
+      .event h4 { max-width: 30ch; }
+    }
+
+    @media (hover: hover) {
+      .feature:hover { transform: translateY(-0.35rem); }
+      .event-link:hover h4 { color: var(--region-color); }
+      .filter:hover { background: var(--paper-deep); }
+      .filter[aria-pressed="true"]:hover { background: var(--ink); }
+      .subscribe-button:hover { background: var(--paper); border-color: var(--paper); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+    }
+
+    @media print {
+      body { background: var(--paper); }
+      .filter-dock, .subscribe { display: none; }
+      .feature, .event { break-inside: avoid; }
+      a { text-decoration: none; }
+    }
+
+    @keyframes reveal {
+      from { opacity: 0; transform: translateY(1.2rem); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+  <!-- Cloudflare Web Analytics -->
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "147476885ede4939b262ff1b3c6e16be"}'></script>
+  <!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to events</a>
+
+  <header class="shell masthead">
+    <a class="brand" href="#top" aria-label="SoCal Tech Signal home">
+      <span>SoCal</span><span class="brand-slash">/</span><span>Signal</span>
+    </a>
+    <p class="masthead-note" id="cadence"></p>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <svg class="route-map" viewBox="0 0 620 520" aria-hidden="true">
+        <path d="M122 70C228 112 300 135 348 214C399 296 438 343 524 450" fill="none" stroke="currentColor" stroke-width="4" stroke-dasharray="9 13"/>
+        <path d="M125 70C189 113 228 159 242 216C266 313 370 392 524 450" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <circle cx="122" cy="70" r="14" fill="currentColor"/><circle cx="348" cy="214" r="14" fill="currentColor"/><circle cx="524" cy="450" r="14" fill="currentColor"/>
+        <text x="79" y="45" fill="currentColor" font-family="sans-serif" font-size="22">LA</text>
+        <text x="371" y="210" fill="currentColor" font-family="sans-serif" font-size="22">OC</text>
+        <text x="543" y="478" fill="currentColor" font-family="sans-serif" font-size="22">SD</text>
+      </svg>
+      <div class="shell hero-grid">
+        <div>
+          <p class="issue-kicker">Curated in-person</p>
+          <h1>SoCal AI + Tech Events</h1>
+        </div>
+        <div class="hero-copy">
+          <p class="dek" id="dek"></p>
+          <p class="audience" id="audience"></p>
+          <dl class="issue-meta">
+            <dt>Edition</dt><dd id="issue-date"></dd>
+            <dt>Window</dt><dd id="coverage"></dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="subscribe" id="subscribe" aria-labelledby="subscribe-title">
+      <div class="shell subscribe-grid">
+        <div class="subscribe-copy">
+          <p class="subscribe-kicker">The weekly send</p>
+          <h2 id="subscribe-title">Want next week’s signal in your inbox?</h2>
+          <p class="subscribe-note">One useful email a week. The complete SoCal AI + tech event list, before the week fills up.</p>
+        </div>
+        <form class="subscribe-form" id="subscribe-form" novalidate>
+          <label class="visually-hidden" for="subscribe-email">Email address</label>
+          <div class="subscribe-fields">
+            <input class="subscribe-input" id="subscribe-email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com" maxlength="254" required aria-describedby="subscribe-meta subscribe-status">
+            <button class="subscribe-button" id="subscribe-button" type="submit">Send me the signal</button>
+          </div>
+          <label class="subscribe-honeypot" aria-hidden="true">Leave this field empty<input name="website" tabindex="-1" autocomplete="off"></label>
+          <p class="subscribe-meta" id="subscribe-meta">No spam. Unsubscribe anytime. <a href="/privacy.html">Privacy.</a></p>
+          <p class="subscribe-status" id="subscribe-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section shell" aria-labelledby="featured-title">
+      <div class="section-head">
+        <h2 class="section-title" id="featured-title">Three to circle.</h2>
+        <p class="section-note">The strongest reasons to rearrange the week—selected for program quality, specificity, and the room they’re likely to attract.</p>
+      </div>
+      <div class="features" id="features"></div>
+    </section>
+
+    <nav class="filter-dock" aria-label="Filter events by region">
+      <div class="filter-scroll">
+        <span class="filter-label">Show</span>
+        <button class="filter" type="button" data-filter="All" aria-pressed="true">All</button>
+        <button class="filter" type="button" data-filter="Drive" aria-pressed="false">Worth the drive</button>
+        <button class="filter" type="button" data-filter="OC" aria-pressed="false">Orange County</button>
+        <button class="filter" type="button" data-filter="LA" aria-pressed="false">Los Angeles</button>
+        <button class="filter" type="button" data-filter="SD" aria-pressed="false">San Diego</button>
+        <button class="filter" type="button" data-filter="Later" aria-pressed="false">Later</button>
+      </div>
+    </nav>
+
+    <section class="directory shell" aria-labelledby="directory-title">
+      <div class="directory-head">
+        <h2 class="section-title" id="directory-title">The full field guide.</h2>
+        <p class="directory-count" id="directory-count" aria-live="polite"></p>
+      </div>
+      <div id="directory"></div>
+      <p class="empty" id="empty">No events match this view.</p>
+    </section>
+
+    <section class="about" id="about">
+      <div class="shell about-grid">
+        <h2>What this is.</h2>
+        <div>
+          <p id="about-copy"></p>
+        </div>
+      </div>
+      <div class="shell footer-line">
+        <span>SoCal Tech Signal</span>
+        <span>Orange County · Los Angeles · San Diego</span>
+        <span id="footer-date"></span>
+        <a href="#subscribe">Get the weekly email</a>
+        <a class="maker-link" href="https://vivekhaldar.com/" target="_blank" rel="me noopener noreferrer" aria-label="Made with love by Vivek Haldar">Made with <span class="maker-heart" aria-hidden="true">♥</span> by Vivek Haldar</a>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const issue = {"publication":"SoCal Tech Signal","slug":"2026-12-20","issueDate":"December 20, 2026","coverage":"Monday, December 21 through Sunday, December 27","dek":"The in-person AI, engineering, security, and founder events worth leaving the house for.","intro":"What should a coding agent do when it stops halfway through a job? On Tuesday in San Diego, Foresight Sports’ Kody Peterson shares where his team lets an agent resume and where a human needs to step in. In Culver City that evening, CRASH Space invites builders to show unfinished projects. Orange County’s one verified pick is for families: a three-day robot-building and Scratch camp in Tustin.","audience":"For technical founders, builders, engineering and security leaders, and hands-on operators across Southern California.","cadence":"Updated weekly","webUrl":"https://socaltech.live/","archiveUrl":"https://socaltech.live/issues/2026-12-20/","featured":[{"title":"GDG San Diego DevFest: Building and Securing AI Agents","url":"https://gdg.community.dev/events/details/google-gdg-san-diego-presents-devfest-2026/","meta":"Tuesday, December 22 · 2:45–7:30 p.m. PST · Scripps Ranch · Free RSVP; sign-in required","description":"At 3:30, Gabriel Morales shows how he turned a model-benchmarking workshop into a live multiplayer game. At 5:15, Foresight Sports’ Kody Peterson explains what happens when a coding agent stops mid-job, and where his team still requires human review. Mo Malaka follows at 6:15 with ways to limit an agent’s API access. Developers and curious newcomers are welcome at Venture X, 10089 Willow Creek Road. Bring a laptop; for the build-along, have Antigravity installed and Gemini and GitHub accounts ready. Parking is free.","region":"Featured","starred":false,"tags":["AI builders","Hands-on"]},{"title":"CRASH Space: Project Show and Tell","url":"https://www.meetup.com/crash-space/events/317683195/","meta":"Tuesday, December 22 · 8:00–9:30 p.m. PST · Culver City · Free RSVP","description":"Bring a work in progress to show other builders, or come see what members of this volunteer-run hackerspace are making. The room discusses recent projects and what their builders plan to try next. First-time visitors can tour the space at 10526 Venice Boulevard; you don’t need a project to attend.","region":"Featured","starred":false,"tags":["Hands-on"]},{"title":"Magikid Tustin: Build Reindeer Robots and Code a Scratch Game","url":"https://magikidlab.com/tustin/new/camps","meta":"Monday–Wednesday, December 21–23 · 9:00 a.m.–3:00 p.m. PST each day · Tustin · Grades K–8, ages 5+ · Calendar: $99 per day or $249 for three days","description":"Children build reindeer and gingerbread robots, code holiday games in Scratch and 3D-print an ornament at Magikid Robotics Lab, 17395 17th Street, Suite D. A parent or guardian must register the child and complete a waiver. The program runs across three days; the organizer hasn’t assigned projects to individual dates. On the linked page, choose Winter Camp → Select Camps Dates: the calendar showed $99 per day or $249 for all three. The lab’s separate holiday form quotes $129 per day or $387 for three and displays the wrong dates at day selection. Use the calendar and check the total before paying; the published cash-refund window has passed.","region":"Featured","starred":false,"tags":["AI builders","Hands-on"]}],"events":[{"title":"Magikid Tustin: Build Reindeer Robots and Code a Scratch Game","url":"https://magikidlab.com/tustin/new/camps","meta":"Monday–Wednesday, December 21–23 · 9:00 a.m.–3:00 p.m. PST each day · Tustin · Grades K–8, ages 5+ · Calendar: $99 per day or $249 for three days","description":"Children build reindeer and gingerbread robots, code holiday games in Scratch and 3D-print an ornament at Magikid Robotics Lab, 17395 17th Street, Suite D. A parent or guardian must register the child and complete a waiver. The program runs across three days; the organizer hasn’t assigned projects to individual dates. On the linked page, choose Winter Camp → Select Camps Dates: the calendar showed $99 per day or $249 for all three. The lab’s separate holiday form quotes $129 per day or $387 for three and displays the wrong dates at day selection. Use the calendar and check the total before paying; the published cash-refund window has passed.","region":"OC","starred":true,"tags":["AI builders","Hands-on"]},{"title":"Learn Teach Code LA: Burbank Project Night","url":"https://www.meetup.com/learnteachcode/events/317465520/","meta":"Tuesday, December 22 · 6:00–9:00 p.m. PST · Burbank · Free RSVP","description":"Bring a laptop, charger and something you want to build. The first half hour is for food and introductions; project work starts at 6:30. Beginners can ask other programmers for help, but there’s no instructor or set lesson. The group meets at Starbucks, 1520 West Olive Avenue, and asks participants to buy a drink or snack.","region":"LA","starred":false,"tags":["Hands-on"]},{"title":"CRASH Space: Project Show and Tell","url":"https://www.meetup.com/crash-space/events/317683195/","meta":"Tuesday, December 22 · 8:00–9:30 p.m. PST · Culver City · Free RSVP","description":"Bring a work in progress to show other builders, or come see what members of this volunteer-run hackerspace are making. The room discusses recent projects and what their builders plan to try next. First-time visitors can tour the space at 10526 Venice Boulevard; you don’t need a project to attend.","region":"LA","starred":true,"tags":["Hands-on"]},{"title":"Learn Teach Code LA: Pasadena Project Morning","url":"https://www.meetup.com/learnteachcode/events/317465522/","meta":"Saturday, December 26 · 9:00–11:00 a.m. PST · Pasadena · Free RSVP","description":"Spend two hours on your own code or study problem with other developers at Savvvys, 36 West Colorado Boulevard, across from Edwin Mills. Introductions start at 9; drop in when you can. Bring a laptop and plan to buy a drink or snack. Beginners are welcome, and there’s no formal lesson.","region":"LA","starred":false,"tags":[]},{"title":"Learn Teach Code LA: Arts District Coding Session","url":"https://www.meetup.com/learnteachcode/events/317465523/","meta":"Sunday, December 27 · 10:00 a.m.–2:00 p.m. PST · Downtown Los Angeles · Free RSVP; seating first come, first served","description":"Bring the project you’re trying to finish, your coding device and any study materials. Hosts I. D. and Tea M. welcome beginners for four hours of independent work and peer help at Groundwork Coffee Co., 811 Traction Avenue. An RSVP doesn’t hold a chair; arrive early if you need one.","region":"LA","starred":false,"tags":["AI builders","Hands-on"]},{"title":"GDG San Diego DevFest: Building and Securing AI Agents","url":"https://gdg.community.dev/events/details/google-gdg-san-diego-presents-devfest-2026/","meta":"Tuesday, December 22 · 2:45–7:30 p.m. PST · Scripps Ranch · Free RSVP; sign-in required","description":"At 3:30, Gabriel Morales shows how he turned a model-benchmarking workshop into a live multiplayer game. At 5:15, Foresight Sports’ Kody Peterson explains what happens when a coding agent stops mid-job, and where his team still requires human review. Mo Malaka follows at 6:15 with ways to limit an agent’s API access. Developers and curious newcomers are welcome at Venture X, 10089 Willow Creek Road. Bring a laptop; for the build-along, have Antigravity installed and Gemini and GitHub accounts ready. Parking is free.","region":"SD","starred":true,"tags":["AI builders","Hands-on"]},{"title":"FIRST LEGO League: Learn to Code a Robot","url":"https://sandiego.events.mylibrary.digital/event?id=427126","meta":"Tuesday, December 22 · 4:30–7:30 p.m. PST · Rancho Bernardo · Walk-ins welcome; space limited","description":"Kids ages 6 and up can try robot programming and find out about joining a FIRST LEGO League team. Meet in the seminar room at Rancho Bernardo Library, 17110 Bernardo Center Drive. No signup is needed, but children under 8 must come with an adult.","region":"SD","starred":false,"tags":[]},{"title":"The LEAGUE: Program a Micro:bit Robot","url":"https://jtl.pike13.com/e/282189254","meta":"Sunday, December 27 · 1:00–2:30 p.m. PST · Carmel Valley · $70 single visit","description":"Students in grades 3–8 program a robot’s motors, sensors and LEDs. Equipment is supplied; the $55 kit is optional if you want to keep the robot. The dated booking lists the Carmel Valley campus, 12625 High Bluff Drive, and showed four spaces. Buying a pass does not reserve a seat: contact the League to book the class. Cancel at least 24 hours ahead to keep the pass.","region":"SD","starred":false,"tags":[]}],"counts":{"Drive":0,"OC":1,"LA":4,"SD":3,"Later":0},"signup":{"mode":"live","endpoint":"https://socal-tech-signal-signup.vivekhaldar-02231129.workers.dev/subscribe"}};
+    const regionNames = { Drive: 'Worth the drive', OC: 'Orange County', LA: 'Los Angeles', SD: 'San Diego', Later: 'Later on the radar' };
+    const regionOrder = ['Drive', 'OC', 'LA', 'SD', 'Later'];
+    let activeFilter = 'All';
+
+    const escapeHtml = (value = '') => value.replace(/[&<>"]/g, (character) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[character]);
+
+    document.getElementById('cadence').textContent = issue.cadence;
+    document.getElementById('dek').textContent = issue.dek;
+    document.getElementById('audience').textContent = issue.audience;
+    document.getElementById('issue-date').textContent = issue.issueDate;
+    document.getElementById('coverage').textContent = issue.coverage;
+    document.getElementById('about-copy').textContent = `${issue.publication} is an independent weekly edit of in-person AI, engineering, security, and founder events for people building and operating technology across Southern California.`;
+    document.getElementById('footer-date').textContent = issue.issueDate;
+
+    const subscribeForm = document.getElementById('subscribe-form');
+    const subscribeEmail = document.getElementById('subscribe-email');
+    const subscribeButton = document.getElementById('subscribe-button');
+    const subscribeStatus = document.getElementById('subscribe-status');
+    const signupMode = issue.signup?.mode || 'disabled';
+    const signupEndpoint = issue.signup?.endpoint || '';
+
+    const setSubscribeStatus = (message, state = '') => {
+      subscribeStatus.textContent = message;
+      subscribeStatus.dataset.state = state;
+    };
+
+    const subscribeRequest = async (payload) => {
+      if (signupMode === 'mock') {
+        await new Promise((resolve) => window.setTimeout(resolve, 550));
+        return { ok: true };
+      }
+      if (signupMode !== 'live' || !signupEndpoint) {
+        return { ok: false, status: 503, message: 'Email signup is opening soon.' };
+      }
+
+      const controller = new AbortController();
+      const timeout = window.setTimeout(() => controller.abort(), 10000);
+      try {
+        const response = await fetch(signupEndpoint, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload),
+          signal: controller.signal,
+        });
+        const body = await response.json().catch(() => ({}));
+        return { ok: response.ok, status: response.status, message: body.message };
+      } catch (error) {
+        return {
+          ok: false,
+          status: 0,
+          message: error.name === 'AbortError'
+            ? 'The request timed out. Try again.'
+            : 'Couldn’t start your signup. Try again in a moment.',
+        };
+      } finally {
+        window.clearTimeout(timeout);
+      }
+    };
+
+    subscribeForm.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      subscribeEmail.setAttribute('aria-invalid', 'false');
+      setSubscribeStatus('');
+
+      if (!subscribeEmail.validity.valid) {
+        subscribeEmail.setAttribute('aria-invalid', 'true');
+        setSubscribeStatus('Enter a valid email address.', 'error');
+        subscribeEmail.focus();
+        return;
+      }
+
+      subscribeButton.disabled = true;
+      subscribeButton.textContent = 'Sending…';
+      const result = await subscribeRequest({
+        email: subscribeEmail.value.trim(),
+        website: subscribeForm.elements.website.value,
+      });
+
+      if (result.ok) {
+        subscribeForm.reset();
+        setSubscribeStatus('Check your inbox to confirm.', 'success');
+      } else {
+        const message = result.status === 429
+          ? 'Too many attempts. Try again in a few minutes.'
+          : result.message || 'Couldn’t start your signup. Try again in a moment.';
+        setSubscribeStatus(message, 'error');
+      }
+
+      subscribeButton.disabled = false;
+      subscribeButton.textContent = 'Send me the signal';
+    });
+
+    document.getElementById('features').innerHTML = issue.featured.map((event, index) => `
+      <a class="feature" style="--i:${index}" data-number="0${index + 1}" href="${escapeHtml(event.url)}" target="_blank" rel="noopener noreferrer">
+        <div>
+          <p class="eyebrow">Editor’s pick 0${index + 1}</p>
+          <h3>${escapeHtml(event.title)}</h3>
+          <p class="feature-meta">${escapeHtml(event.meta)}</p>
+        </div>
+        <div class="feature-foot">
+          <p class="feature-description">${escapeHtml(event.description)}</p>
+          <span class="feature-arrow" aria-hidden="true">↗</span>
+        </div>
+      </a>
+    `).join('');
+
+    function renderDirectory() {
+      const visibleRegions = activeFilter === 'All' ? regionOrder : [activeFilter];
+      const visibleEvents = issue.events.filter((event) => activeFilter === 'All' || event.region === activeFilter);
+      document.getElementById('directory-count').textContent = `${visibleEvents.length} ${visibleEvents.length === 1 ? 'event' : 'events'} in this view`;
+      document.getElementById('empty').style.display = visibleEvents.length ? 'none' : 'block';
+      document.getElementById('directory').innerHTML = visibleRegions.map((region) => {
+        const events = issue.events.filter((event) => event.region === region);
+        if (!events.length) return '';
+        return `
+          <section class="region-group" data-region="${region}" aria-labelledby="region-${region}">
+            <div class="region-head">
+              <h3 id="region-${region}">${regionNames[region]}</h3>
+              <span class="region-count">${events.length}</span>
+            </div>
+            <ol class="event-list">
+              ${events.map((event) => `
+                <li class="event">
+                  <a class="event-link" href="${escapeHtml(event.url)}" target="_blank" rel="noopener noreferrer">
+                    <div>
+                      <p class="event-meta">${escapeHtml(event.meta)}</p>
+                      <h4>${event.starred ? '<span aria-label="Editor’s pick">★ </span>' : ''}${escapeHtml(event.title)}</h4>
+                      <p class="event-description">${escapeHtml(event.description)}</p>
+                    </div>
+                    <div class="event-side">
+                      <div class="tags">${event.tags.map((tag) => `<span class="tag">${escapeHtml(tag)}</span>`).join('')}</div>
+                      <span class="event-arrow" aria-hidden="true">↗</span>
+                    </div>
+                  </a>
+                </li>
+              `).join('')}
+            </ol>
+          </section>
+        `;
+      }).join('');
+    }
+
+    document.querySelectorAll('.filter').forEach((button) => {
+      button.addEventListener('click', () => {
+        activeFilter = button.dataset.filter;
+        document.querySelectorAll('.filter').forEach((item) => item.setAttribute('aria-pressed', String(item === button)));
+        renderDirectory();
+        document.getElementById('directory-title').scrollIntoView({ block: 'start', behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+      });
+    });
+
+    renderDirectory();
+  </script>
+</body>
+</html>

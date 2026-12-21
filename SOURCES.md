@@ -145,6 +145,8 @@ Editorial direction for the September 14 revision: target 10–15 listings each 
 
 ## Maintenance
 
+December 20, 2026: [Learn Teach Code LA](https://www.meetup.com/learnteachcode/) lists separate project sessions by neighborhood. Verify each dated RSVP and whether the host asks for a café purchase. At [CRASH Space](https://blog.crashspace.org/crash-meetups/), the series description explains the format, but the dated Meetup can cancel a holiday occurrence. Check the event banner even if an event-chat button still says “Attend.” See [the holiday sweep](docs/sweeps/2026-12-20.md).
+
 December 13, 2026: Check individual ticket tiers. At The KINN, a public standard ticket can have different approval rules from a member ticket. In San Diego, a sold-out free standby tier and an available paid seat shared one Eventbrite listing. See [the dated sweep](docs/sweeps/2026-12-13.md).
 
 December 6, 2026: [Urban Workshop](https://urbanworkshop.net/eeclass/) publishes recurring class descriptions separately from dated booking inventory; match the class code and check the booking’s age limits and fee. For GDG conferences, use the chapter ticket page for actual admissions and pedestrian entrances, not a map pin or the venue’s usual front door. The [San Diego public library calendar](https://sandiego.events.mylibrary.digital/) surfaced a dated hardware club with walk-in and age rules. Recheck cancellation banners even for detailed programs: Vibe Code LA, HanaHaus office hours and an IEEE RF design talk were still discoverable after cancellation. See [the dated sweep](docs/sweeps/2026-12-06.md).
