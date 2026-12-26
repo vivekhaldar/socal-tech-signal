@@ -1,6 +1,6 @@
 # SoCal Event Source Registry
 
-Last updated: 2026-12-06
+Last updated: 2026-12-26
 
 Use this registry before open-ended discovery. Query every proven source for the coverage window, then search broadly for new sources and events. A source being listed here does not waive canonical event-page verification.
 
@@ -48,6 +48,16 @@ Editorial direction for the September 14 revision: target 10–15 listings each 
 | [EcoVG events](https://events.ecovg.com/events) | Vetted startup presentations, founder-investor discussions, and venture programs | Preserve active-investor eligibility, private-invite sessions, and the distinction between applying to pitch and being accepted. The October 1 Irvine summit’s active-investor ticket is free. |
 
 ## Proven Los Angeles organizers and communities
+
+On every LA sweep, check all seven communities from [Basil Latif’s LA roundup](https://x.com/bazill_theG/status/2136555833169510631) for current events:
+
+- Nerdstage (@NerdstageHQ): Demo Day LA and tech happy hours.
+- AI LA (@AILA_Community): talks and summits.
+- [The KINN](https://luma.com/KINNevents) in Venice: First Fridays and Claude Code sessions.
+- OpenClaw LA in Echo Park: agent builder meetups and demos.
+- AI Tinkerers Los Angeles: hands-on technical demos. Check the chapter independently of The KINN.
+- [Data Con LA](https://www.dataconla.com/events/): data engineering, analytics, and ML.
+- Agentic LA in Culver City: Tim Shea’s AI agent meetups.
 
 | Source | What it is good for | Notes |
 | --- | --- | --- |
