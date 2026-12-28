@@ -1,6 +1,6 @@
 # SoCal Event Source Registry
 
-Last updated: 2026-12-26
+Last updated: 2026-12-27
 
 Use this registry before open-ended discovery. Query every proven source for the coverage window, then search broadly for new sources and events. A source being listed here does not waive canonical event-page verification.
 
@@ -56,8 +56,8 @@ On every LA sweep, check all seven communities from [Basil Latif’s LA roundup]
 - [The KINN](https://luma.com/KINNevents) in Venice: First Fridays and Claude Code sessions.
 - OpenClaw LA in Echo Park: agent builder meetups and demos.
 - AI Tinkerers Los Angeles: hands-on technical demos. Check the chapter independently of The KINN.
-- [Data Con LA](https://www.dataconla.com/events/): data engineering, analytics, and ML.
-- Agentic LA in Culver City: Tim Shea’s AI agent meetups.
+- [Data Con LA](https://www.dataconla.com/calendar/): data engineering, analytics, and ML.
+- [Agentic LA](https://luma.com/Agentic_LA) in Culver City: Tim Shea’s AI agent meetups.
 
 | Source | What it is good for | Notes |
 | --- | --- | --- |
@@ -154,6 +154,8 @@ On every LA sweep, check all seven communities from [Basil Latif’s LA roundup]
 | [UC Riverside Computer Science and Engineering events](https://www1.cs.ucr.edu/events) | Robotics, AI, systems, and computer-science colloquia for “Worth the drive” | The October 30 robotics colloquium has a concrete technical abstract, room, hours, free admission, and a student target audience. Read the individual detail page: text-extraction snapshots of the index can lag the live site. A free university seminar does not establish unrestricted visitor access. |
 
 ## Maintenance
+
+December 27, 2026: [Learn AI LA](https://www.meetup.com/learn-ai-la/) lists live model demonstrations. Check the description for the room when the map lists only a street address. [Sifr](https://luma.com/sifrdotbuild) runs prototype workshops in OC that appear in LA indexes. Distinguish the public workshop from its invitation-only follow-up. See the [New Year sweep](docs/sweeps/2026-12-27.md).
 
 December 20, 2026: [Learn Teach Code LA](https://www.meetup.com/learnteachcode/) lists separate project sessions by neighborhood. Verify each dated RSVP and whether the host asks for a café purchase. At [CRASH Space](https://blog.crashspace.org/crash-meetups/), the series description explains the format, but the dated Meetup can cancel a holiday occurrence. Check the event banner even if an event-chat button still says “Attend.” See [the holiday sweep](docs/sweeps/2026-12-20.md).
 
